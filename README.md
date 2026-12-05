@@ -400,10 +400,12 @@ Publish the website in the LocalHost.
 ~~~
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-04 135027.png>) 
-![alt text](<Screenshot 2026-12-04 135038.png>) 
-![alt text](<Screenshot 2026-12-04 135051.png>) 
-![alt text](<Screenshot 2026-12-04 135102.png>)
+<img width="1437" height="573" alt="Screenshot 2026-12-04 135027" src="https://github.com/user-attachments/assets/96506d68-098c-4c9b-b8b5-b692980f971c" />
+
+<img width="1300" height="782" alt="Screenshot 2026-12-04 135038" src="https://github.com/user-attachments/assets/9691b85e-4be0-4fea-a03d-f6335e7be94e" />
+<img width="1467" height="802" alt="Screenshot 2026-12-04 135051" src="https://github.com/user-attachments/assets/deabf2f5-79d7-40dc-b670-4bebf76fe237" />
+<img width="1436" height="920" alt="Screenshot 2026-12-04 135102" src="https://github.com/user-attachments/assets/08e8aca4-2104-46e9-b0f9-6c5bf603d38c" />
+
 
 ## RESULT:
 The program for designing book front cover page using HTML and CSS is completed successfully.
